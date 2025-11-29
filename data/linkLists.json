@@ -1,0 +1,54 @@
+[
+ 	{
+ 		"links_num": 4,
+ 		"results": [
+ 			{
+ 				"url": "www.google.com",
+ 				"status": "available"
+ 			},
+ 			{
+ 				"url": "gogogogle.com",
+ 				"status": "not available"
+ 			}
+ 		]
+ 	},
+ 	{
+ 		"links_num": 1,
+ 		"results": [
+ 			{
+ 				"url": "www.goodaasggle.com",
+ 				"status": "not available"
+ 			},
+ 			{
+ 				"url": "я.рус",
+ 				"status": "available"
+ 			}
+ 		]
+ 	},
+ 	{
+ 		"links_num": 2,
+ 		"results": [
+ 			{
+ 				"url": "www.goodaasggle.com",
+ 				"status": "not available"
+ 			},
+ 			{
+ 				"url": "я.рус",
+ 				"status": "available"
+ 			}
+ 		]
+ 	},
+ 	{
+ 		"links_num": 3,
+ 		"results": [
+ 			{
+ 				"url": "www.google.com",
+ 				"status": "available"
+ 			},
+ 			{
+ 				"url": "gogogogle.com",
+ 				"status": "not available"
+ 			}
+ 		]
+ 	}
+ ]
